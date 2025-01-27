@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Overview](Overview)
 - [Installation Guide](Installation-Guide)
-- [SOC Modules](Socarium-Integration-Configuration)
+- [Socarium Integration Config](Socarium-Integration-Configuration)
 - [Proof of Concept](Proof-of-Concept)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
