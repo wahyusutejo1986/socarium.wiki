@@ -9,7 +9,7 @@
 
 ### Recommendation Deployment
 
-![](https://github.com/wahyusutejo1986/socarium/blob/main/images/Infrastructure%20Deployement.png)
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/socarium.png)
 
 #### Clone Repository
 Clone all the repository for the deployment SOC package
