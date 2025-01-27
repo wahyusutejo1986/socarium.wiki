@@ -18,7 +18,7 @@ git clone https://github.com/wahyusutejo1986/socarium.git
 ```
 
 #### Permission 
-Give the permission to the all scripts in the soc folder
+Give the permission to the all scripts in the socarium folder
 ```bash
 cd ~/socarium
 ```
