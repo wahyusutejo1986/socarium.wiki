@@ -1,6 +1,8 @@
 - [Home](Home)
 - [Overview](Overview)
 - [Installation Guide](Installation-Guide)
+> * [Installation All Core](Install-All-Core-SOC-Package)
+> * [INstallation By Manual]()
 - [Socarium Integration Config](Socarium-Integration-Configuration)
 - [Proof of Concept](Proof-of-Concept)
 - [Troubleshooting](Troubleshooting)
