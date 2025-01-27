@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Overview](Overview)
 - [Installation Guide](Installation-Guide)
-    - [Installation Main Tools at Once](Install-All-Core-SOC-Package)
+    - [Installation Main Tools at Once](Installation-Main-Tools-at-Once)
     - [Installation Manually](Installation-Manually)
 - [Socarium Integration Config](Socarium-Integration-Configuration)
 - [Proof of Concept](Proof-of-Concept)
