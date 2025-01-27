@@ -15,3 +15,13 @@
 Clone all the repository for the deployment SOC package
 ```bash
 git clone https://github.com/wahyusutejo1986/socarium.git
+```
+
+#### Permission 
+Give the permission to the all script in the soc folder
+```bash
+cd ~/soc
+```
+```bash
+chmod +x *.sh
+```
