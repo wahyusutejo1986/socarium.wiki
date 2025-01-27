@@ -5,19 +5,7 @@ Socarium is a modular, open-source Security Operations Center (SOC) management p
 
 This wiki provides comprehensive documentation, guides, and references to help you understand and utilize Socarium effectively.
 
-<div align="center" width="100" height="100">
-
-  <h3 align="center">System Overview</h3>
-
-  <p align="center">
-    <br />
-    <a href="https://github.com/wahyusutejo1986/socarium/blob/main/images/socarium.png">
-    <img src="images/socarium.png">
-    </a>
-    <br />
-    <br />
-  </p>
-</div>
+![](https://github.com/wahyusutejo1986/socarium/blob/main/images/socarium.png)
 
 ## Key Sections:
 - [Installation Guide](./Installation-Guide)
