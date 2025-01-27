@@ -4,8 +4,8 @@
 
 ### System Requirements
 - **Memory:** Minimum 16GB RAM.
-- **Disk Space:** At least 50GB of free space.
-- **Operating System:** Linux (Ubuntu recommended).
+- **Disk Space:** At least 100GB of free space.
+- **Operating System:** Linux (The SOC Package Tested with Ubuntu 24.04).
 
 ### Required Tools
 Install the following tools:
