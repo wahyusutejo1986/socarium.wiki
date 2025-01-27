@@ -27,5 +27,6 @@ chmod +x *.sh
 ```
 
 #### Run the script
+Run the main installation script:
 ```bash
 ./main.sh
