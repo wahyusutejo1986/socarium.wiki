@@ -25,3 +25,7 @@ cd ~/socarium
 ```bash
 chmod +x *.sh
 ```
+
+#### Run the script
+```bash
+./main.sh
