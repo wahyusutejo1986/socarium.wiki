@@ -7,6 +7,8 @@
 - **Disk Space:** At least 100GB of free space.
 - **Operating System:** Linux (The SOC Package Tested with Ubuntu 24.04).
 
+### Recommendation Deployement
+
 ![](https://github.com/wahyusutejo1986/socarium/blob/main/images/Infrastructure%20Deployement.png)
 
 ### Required Tools
