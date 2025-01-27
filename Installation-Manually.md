@@ -1,0 +1,1 @@
+Installation manually will coming soon
