@@ -17,7 +17,7 @@ Clone all the repository for the deployment SOC package
 git clone https://github.com/wahyusutejo1986/socarium.git
 ```
 
-#### Permission 
+#### Give The Execute Permission 
 Give the permission to the all scripts in the socarium folder
 ```bash
 cd ~/socarium
@@ -26,7 +26,7 @@ cd ~/socarium
 chmod +x *.sh
 ```
 
-#### Run the script
+#### Run The Script
 Run the main installation script:
 ```bash
 ./main.sh
@@ -41,3 +41,7 @@ This will download and install all required tools and libraries.
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/process1.png)
 
 Wait for the installation to complete. This process may take some time depending on your system and network speed.
+
+If the process finish the starting menu will pop up again.
+
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/manu1.png)
