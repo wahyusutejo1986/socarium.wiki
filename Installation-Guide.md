@@ -7,7 +7,7 @@
 - **Disk Space:** At least 100GB of free space.
 - **Operating System:** Linux (The SOC Package Tested with Ubuntu 24.04).
 
-### Recommendation Deployment
+### System Overview
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/socarium.png)
 
@@ -20,7 +20,7 @@ git clone https://github.com/wahyusutejo1986/socarium.git
 #### Permission 
 Give the permission to the all scripts in the soc folder
 ```bash
-cd ~/soc
+cd ~/socarium
 ```
 ```bash
 chmod +x *.sh
