@@ -48,10 +48,10 @@ Access the security platforms from your browser apps for continue verify the ins
 #### Shuffle
 
 * URL: `http://<your-server-ip>:3443`
-* Default Credentials:
 
-`Username: admin@example.com`
-`Password: password`
+You need to register the admin account, please follow the steps:
+
+images is coming soon
 
 #### MISP
 
