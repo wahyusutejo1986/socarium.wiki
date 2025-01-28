@@ -3,7 +3,7 @@
 - [Installation Guide](Installation-Guide)
     - [Installation Main Tools at Once](Installation-Main-Tools-at-Once)
     - [Installation Manually](Installation-Manually)
-- [Configuration-Guide](Configuration-Guide)
+- [Configuration Guide](Configuration-Guide)
     - [Wazuh-DFIR IRIS Integration](Wazuh‐DFIR-IRIS-Integration)
     - [Wazuh-MISP Integration](Wazuh‐MISP-Integration)
     - [DFIR-IRIS Module Wazuh Indexer](DFIR-IRIS-Module-Wazuh-Indexer)
