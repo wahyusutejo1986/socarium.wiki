@@ -1,1 +1,0 @@
-Configuration manual will upload soon
