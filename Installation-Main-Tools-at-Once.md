@@ -27,7 +27,7 @@ sudo docker ps
 ```
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/verify1.png)
 
-Access the security platforms from your browser for continue verify the installation.
+Access the security platforms from your browser apps for continue verify the installation.
 
 #### Wazuh 
 
@@ -73,16 +73,16 @@ Edit `baseurl: https://<your ip address>:10443` to your server IP address.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/misp-config.png)
 
-Press `Ctrl + o` to save the edited file and `Enter`
+Press `Ctrl + o` to save the edited file and `Enter` to confirm it.
 
-Press `Ctrl + x` to exit the text editor
+Press `Ctrl + x` to exit the text editor.
 
-Exit the root access
+Exit the root access.
 ```bash
 exit
 ```
 
-You are ready to access the MISP page via your browser app
+You are ready to access the MISP page via your browser app.
 
 * URL: `https://<your-server-ip>:10443`
 * Default Credentials:
