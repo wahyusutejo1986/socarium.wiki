@@ -16,5 +16,25 @@ After finish the installation, the main menu will be prompt again.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/manu1.png)
 
+To verify the installation, please `Exit` from the main menu.
 
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/manu3.png)
+
+Type this command into the server:
+
+```bash
+sudo docker ps
+```
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/verify1.png)
+
+Access the security platforms from your browser for continue verify the installation.
+
+#### Wazuh 
+
+* URL: https://<your-server-ip>
+* Default Credentials:
+
+`Username: admin`
+
+`Password: SecretPassword`
 
