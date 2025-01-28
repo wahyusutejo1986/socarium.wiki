@@ -3,7 +3,7 @@
 - [Installation Guide](Installation-Guide)
     - [Installation Main Tools at Once](Installation-Main-Tools-at-Once)
     - [Installation Manually](Installation-Manually)
-- [Socarium Integration Config](Socarium-Integration-Configuration)
+- [Configuration-Guide](Configuration-Guide)
 - [Proof of Concept](Proof-of-Concept)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
