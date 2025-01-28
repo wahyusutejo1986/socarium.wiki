@@ -1,4 +1,4 @@
-### Install All Security Operations Platforms
+### Install All Main Tools of SOC Package
 
 #### System Overview
 
