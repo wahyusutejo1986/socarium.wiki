@@ -31,10 +31,79 @@ Access the security platforms from your browser for continue verify the installa
 
 #### Wazuh 
 
-* URL: https://<your-server-ip>
+* URL: `https://<your-server-ip>`
 * Default Credentials:
 
 `Username: admin`
-
 `Password: SecretPassword`
+
+#### DFIR-IRIS
+
+* URL: `https://<your-server-ip>:8443`
+* Default Credentials:
+
+`Username: administrator`
+`Password: socarium`
+
+#### Shuffle
+
+* URL: `http://<your-server-ip>:3443`
+* Default Credentials:
+
+`Username: admin@example.com`
+`Password: password`
+
+#### MISP
+
+you need to modify the `configs` to access the MISP page.
+
+Please follow the configuration:
+
+Get the root access and root password to access the `configs` directory and `config.php`
+```bash
+sudo su
+```
+Access `config.php`
+
+```bash
+nano misp-docker/configs/config.php
+```
+
+Edit `baseurl: https://<your ip address>:10443` to your server IP address.
+
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/misp-config.png)
+
+Press `Ctrl + o` to save the edited file and `Enter`
+
+Press `Ctrl + x` to exit the text editor
+
+Exit the root access
+```bash
+exit
+```
+
+You are ready to access the MISP page via your browser app
+
+* URL: `https://<your-server-ip>:10443`
+* Default Credentials:
+
+`Username: admin@admin.test`
+`Password: admin`
+
+#### Velociraptor
+
+* URL: `https://<your-server-ip>:8889`
+* Default Credentials:
+
+`Username: admin`
+`Password: socarium`
+
+
+
+
+
+
+
+
+
 
