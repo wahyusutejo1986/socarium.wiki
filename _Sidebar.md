@@ -4,6 +4,7 @@
     - [Installation Main Tools at Once](Installation-Main-Tools-at-Once)
     - [Installation Manually](Installation-Manually)
 - [Configuration-Guide](Configuration-Guide)
+    - [Wazuh-DFIR IRIS Integration](Wazuh‐DFIR-IRIS-Integration)
 - [Proof of Concept](Proof-of-Concept)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
