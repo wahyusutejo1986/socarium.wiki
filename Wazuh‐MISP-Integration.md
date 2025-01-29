@@ -72,6 +72,10 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp9-edit.png)
 
+* Press `Ctrl + o` and `Enter` to confirm it.
+
+* Press `Ctrl + x` to exit the text editor.
+
 * Last step you need to execute the `main.sh`.
 
 ```bash
