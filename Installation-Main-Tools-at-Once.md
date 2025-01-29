@@ -51,7 +51,23 @@ Access the security platforms from your browser apps for continue verify the ins
 
 You need to register the admin account, please follow the steps:
 
-images is coming soon
+Access URL `http://<your-server-ip>:3443` or `http://<your-server-ip>:3001`, register page will load.
+
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/shuffle1.png)
+
+Fill in a username and password that you able to remember.
+
+at this example we filled in the username box is `admin` and the password box is `socarium`.
+
+Press `submit` to register the username and password.
+
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/shuffle2.png)
+
+The login page will be prompt after you click `submit`.
+
+Fill in the username and password box with the username and password that previously you created.
+
+![](https://github.com/wahyusutejo1986/soc/blob/master/images/shuffle3.png)
 
 #### MISP
 
@@ -97,13 +113,3 @@ You are ready to access the MISP page via your browser app.
 
 `Username: admin`
 `Password: socarium`
-
-
-
-
-
-
-
-
-
-
